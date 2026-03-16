@@ -1,0 +1,11 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+C:\FinalYear_Project\BaleGodownApi\Services\PackingSlipService.cs(119,37): error CS0117: 'BaleStatus' does not contain a definition for 'Created' [C:\FinalYear_Project\BaleGodownApi\BaleGodownApi.csproj]
+
+Build FAILED.
+
+C:\FinalYear_Project\BaleGodownApi\Services\PackingSlipService.cs(119,37): error CS0117: 'BaleStatus' does not contain a definition for 'Created' [C:\FinalYear_Project\BaleGodownApi\BaleGodownApi.csproj]
+    0 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:01.23
